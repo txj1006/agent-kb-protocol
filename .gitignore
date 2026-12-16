@@ -1,0 +1,26 @@
+# 原件与二进制附件（靠 sha256 校验，不进版本库）
+40_素材/附件/
+40_素材/_原文/
+
+# 索引与报告（脚本重建）
+_index.json
+收件箱/体检报告.md
+收件箱/每日整理.html
+
+# 废纸篓
+99_规则/_废纸篓/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器与系统
+.obsidian/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 下载的工作区（可选）
+_ref/
